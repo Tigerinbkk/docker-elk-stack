@@ -99,6 +99,8 @@ services:
     environment:
       LS_JAVA_OPTS: -Xms256m -Xmx256m
       LOGSTASH_INTERNAL_PASSWORD: ${LOGSTASH_INTERNAL_PASSWORD:-}
+      LOGSTASH_USER: ${LOGSTASH_USER:-}
+      LOGSTASH_PASSWORD: ${LOGSTASH_PASSWORD:-}
     networks:
       - elk
     depends_on:
